@@ -1,4 +1,3 @@
-## Helpers
 - AttributeHelper
 - BagHelper
 - BankerHelper
